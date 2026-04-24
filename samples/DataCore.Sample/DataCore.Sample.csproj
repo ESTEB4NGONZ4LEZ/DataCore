@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\DataCore.Core\DataCore.Core.csproj" />
+    <ProjectReference Include="..\..\src\DataCore.QueryBuilders\DataCore.QueryBuilders.csproj" />
+    <ProjectReference Include="..\..\src\DataCore\DataCore.csproj" />
+    <ProjectReference Include="..\..\src\DataCore.Providers.SqlServer\DataCore.Providers.SqlServer.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.0" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

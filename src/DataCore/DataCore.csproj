@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\DataCore.Core\DataCore.Core.csproj" />
+    <ProjectReference Include="..\DataCore.QueryBuilders\DataCore.QueryBuilders.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Dapper" Version="2.0.4" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <PackageId>DataCore</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Esteban Gonzalez</Authors>
+    <Description>ORM ligero sobre Dapper para .NET. Genera SQL dinámicamente mediante reflexión.</Description>
+  </PropertyGroup>
+
+</Project>
